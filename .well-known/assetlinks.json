@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.javier.hub",
+      "sha256_cert_fingerprints": [
+        "05:61:CF:18:46:CD:AA:B5:D4:0E:04:BC:9D:59:3C:EE:C4:85:56:F7:3A:ED:A6:60:89:6A:4A:0A:57:02:72:11"
+      ]
+    }
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "Biblioteca",
+  "short_name": "Biblioteca",
+  "description": "Tu biblioteca: lo que lees, tu pila, tus deseos y lo que os recomendáis.",
+  "start_url": "/biblioteca/",
+  "scope": "/biblioteca/",
+  "display": "standalone",
+  "background_color": "#F7F4EF",
+  "theme_color": "#F7F4EF",
+  "lang": "es",
+  "icons": [
+    { "src": "/biblioteca/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/biblioteca/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
