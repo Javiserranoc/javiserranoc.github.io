@@ -1,0 +1,1 @@
+var e=`/biblioteca/assets/sql-wasm-Bu87Kycj.wasm`;export{e as default};
